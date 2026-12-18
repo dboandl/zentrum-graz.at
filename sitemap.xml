@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://zentrum-graz.at/</loc></url>
+  <url><loc>https://zentrum-graz.at/anfahrt/</loc></url>
+  <url><loc>https://zentrum-graz.at/raum-mieten/</loc></url>
+  <!-- erst eintragen, wenn KENNENLERN_WOCHE_ONLINE = true (src/kennenlernWoche.ts) -->
+  <!-- <url><loc>https://zentrum-graz.at/kennenlern-woche/</loc></url> -->
+  <url><loc>https://zentrum-graz.at/workshop-nervensystem/</loc></url>
+  <url><loc>https://zentrum-graz.at/maria-priestner-reisenhofer/</loc></url>
+  <url><loc>https://zentrum-graz.at/silvia-schenk/</loc></url>
+  <url><loc>https://zentrum-graz.at/daniel-somos/</loc></url>
+  <url><loc>https://zentrum-graz.at/maltherapie/</loc></url>
+  <url><loc>https://zentrum-graz.at/somatic.experiencing/</loc></url>
+  <url><loc>https://zentrum-graz.at/rundgang/</loc></url>
+  <url><loc>https://zentrum-graz.at/impressum/</loc></url>
+  <url><loc>https://zentrum-graz.at/datenschutz/</loc></url>
+  <url><loc>https://zentrum-graz.at/haftungsausschluss/</loc></url>
+</urlset>
