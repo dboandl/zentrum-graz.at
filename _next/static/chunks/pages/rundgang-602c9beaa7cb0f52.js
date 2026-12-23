@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[585],{4961:function(n,u,t){(window.__NEXT_P=window.__NEXT_P||[]).push(["/rundgang",function(){return t(4437)}])},4437:function(n,u,t){"use strict";t.r(u);var e=t(53);let s=()=>(0,e.jsx)("div",{className:"h-screen -mt-10 sm:-mt-12"});u.default=s}},function(n){n.O(0,[774,888,179],function(){return n(n.s=4961)}),_N_E=n.O()}]);

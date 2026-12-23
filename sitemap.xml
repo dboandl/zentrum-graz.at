@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://zentrum-graz.at/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/kennenlern-woche/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/workshop-nervensystem/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/raum-mieten/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/maria-priestner-reisenhofer/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/silvia-schenk/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/anfahrt/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/impressum/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/datenschutz/</loc><lastmod>2026-12-19</lastmod></url>
+  <url><loc>https://zentrum-graz.at/haftungsausschluss/</loc><lastmod>2026-12-19</lastmod></url>
+  <!-- Kennenlern-Woche: nur solange KENNENLERN_WOCHE_ONLINE = true (src/kennenlernWoche.ts) -->
+  <!-- Nicht eingetragen: maltherapie, somatic.experiencing, rundgang (Platzhalter, noindex in src/seo.ts),
+       daniel-somos (Weiterleitung auf danielsomos.at, src/danielSeite.ts) -->
+</urlset>
